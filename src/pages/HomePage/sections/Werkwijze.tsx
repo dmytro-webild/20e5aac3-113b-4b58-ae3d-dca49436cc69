@@ -28,7 +28,7 @@ const items = [
     imageSrc: "https://picsum.photos/seed/1533343178/1200/800"
   },
   {
-    title: "Samen sparren",
+    title: "Samen groeien",
     description: "Bel of mail altijd voor vragen.",
     imageSrc: "https://picsum.photos/seed/710208179/1200/800"
   },
