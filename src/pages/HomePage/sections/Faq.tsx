@@ -16,7 +16,7 @@ export default function FaqSection(): React.JSX.Element {
           items={[
             {
               question: "Hoe lang duurt een websiteproject?",
-              answer: "Meestal tussen de 2 en 4 weken, afhankelijk van de complexiteit.",
+              answer: "Meestal circa 1 week, afhankelijk van de drukte.",
             },
             {
               question: "Wat kost een website bij Visser Digitaal?",
