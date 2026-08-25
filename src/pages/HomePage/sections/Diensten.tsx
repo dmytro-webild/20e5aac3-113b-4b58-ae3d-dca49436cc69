@@ -10,53 +10,12 @@ export default function DienstenSection(): React.JSX.Element {
     <div id="diensten" data-section="diensten">
         <SectionErrorBoundary name="diensten">
               <FeaturesTaggedCards
-          tag="Wat ik bouw"
-          title="Diensten die resultaat boeken"
-          description="Ik help ondernemers groeien met websites die er niet alleen goed uitzien, maar ook converteren."
-          items={[
-            {
-              tag: "Websites",
-              title: "Bedrijfswebsite",
-              description: "Een heldere site die in één oogopslag laat zien wie u bent, wat u doet en hoe u te bereiken bent.",
-              primaryButton: {
-                text: "Meer info",
-                href: "#",
-              },
-              imageSrc: "http://img.b2bpic.net/free-photo/programming-background-collage_23-2149901769.jpg",
-            },
-            {
-              tag: "E-commerce",
-              title: "Webshop",
-              description: "Producten online verkopen, met een bestelproces dat overzichtelijk en betrouwbaar aanvoelt.",
-              primaryButton: {
-                text: "Meer info",
-                href: "#",
-              },
-              imageSrc: "http://img.b2bpic.net/free-photo/cyber-monday-shopping-cart-with-neon-lights-online-sales_23-2152033026.jpg",
-            },
-            {
-              tag: "Onderhoud",
-              title: "Redesign & Onderhoud",
-              description: "Bestaande website verouderd? Ik maak 'm up-to-date en houd 'm veilig en snel.",
-              primaryButton: {
-                text: "Meer info",
-                href: "#",
-              },
-              imageSrc: "http://img.b2bpic.net/free-photo/gear-front-side-white-background_187299-40157.jpg",
-            },
-            {
-              tag: "SEO",
-              title: "Vindbaarheid",
-              description: "Zorg dat klanten uw bedrijf daadwerkelijk vinden wanneer ze ernaar zoeken via Google.",
-              primaryButton: {
-                text: "Meer info",
-                href: "#",
-              },
-              imageSrc: "http://img.b2bpic.net/free-photo/seo-analysis-business-meeting_53876-94819.jpg",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        tag="Wat ik bouw"
+        title="Diensten die resultaat boeken"
+        description="Ik help ondernemers groeien met websites die er niet alleen goed uitzien, maar ook converteren."
+        items={[{"primaryButton":{"href":"#contact","text":"Neem contact op"},"description":"Een heldere site die in één oogopslag laat zien wie u bent, wat u doet en hoe u te bereiken bent.","title":"Bedrijfswebsite","imageSrc":"http://img.b2bpic.net/free-photo/programming-background-collage_23-2149901769.jpg","tag":"Websites"},{"title":"Webshop","primaryButton":{"text":"Neem contact op","href":"#contact"},"tag":"E-commerce","description":"Producten online verkopen, met een bestelproces dat overzichtelijk en betrouwbaar aanvoelt.","imageSrc":"http://img.b2bpic.net/free-photo/cyber-monday-shopping-cart-with-neon-lights-online-sales_23-2152033026.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/gear-front-side-white-background_187299-40157.jpg","tag":"Onderhoud","description":"Bestaande website verouderd? Ik maak 'm up-to-date en houd 'm veilig en snel.","title":"Redesign & Onderhoud","primaryButton":{"href":"#contact","text":"Neem contact op"}},{"imageSrc":"http://img.b2bpic.net/free-photo/seo-analysis-business-meeting_53876-94819.jpg","description":"Zorg dat klanten uw bedrijf daadwerkelijk vinden wanneer ze ernaar zoeken via Google.","title":"SEO","tag":"Vindbaarheid","primaryButton":{"href":"#contact","text":"Neem contact op"}}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
