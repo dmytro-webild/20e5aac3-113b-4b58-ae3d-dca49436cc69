@@ -122,10 +122,11 @@ const WerkwijzeInline = () => {
                   videoSrc={item.videoSrc}
                   className="rounded group-hover:scale-105 transition-transform duration-500"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
 
-                <div className="absolute inset-x-5 bottom-5 xl:inset-x-6 xl:bottom-6 2xl:inset-x-7 2xl:bottom-7 flex flex-col text-background">
-                  <span className="text-2xl font-semibold leading-snug truncate">{item.title}</span>
-                  <span className="text-base leading-snug truncate">{item.description}</span>
+                <div className="absolute inset-x-5 bottom-5 xl:inset-x-6 xl:bottom-6 2xl:inset-x-7 2xl:bottom-7 flex flex-col text-white z-10 space-y-1">
+                  <span className="text-xl md:text-2xl font-bold leading-tight">{item.title}</span>
+                  <span className="text-sm md:text-base leading-snug text-gray-200">{item.description}</span>
                 </div>
               </div>
             );
