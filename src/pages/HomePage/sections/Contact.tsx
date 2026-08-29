@@ -13,8 +13,8 @@ export default function ContactSection(): React.JSX.Element {
           tag="Contact"
           text="Neem contact op voor een vrijblijvende kennismaking. Meestal ontvangt u dezelfde dag nog een reactie."
           primaryButton={{
-            text: "Bel direct: 06 14 41 11 62",
-            href: "tel:0614411162",
+            text: "Bel direct: 06 15 87 00 35",
+            href: "tel:0615870035",
           }}
           secondaryButton={{
             text: "Mail: pikinrio@outlook.com",

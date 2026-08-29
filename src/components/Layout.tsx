@@ -46,7 +46,7 @@ export default function Layout() {
       logo="Visser Digitaal"
       ctaButton={{
         text: "Bel direct",
-        href: "tel:0614411162",
+        href: "tel:0615870035",
       }}
      navItems={navItems} />
       </SectionErrorBoundary>
@@ -64,7 +64,7 @@ export default function Layout() {
         },
         {
           icon: Phone,
-          href: "tel:0614411162",
+          href: "tel:0615870035",
         },
       ]}
     />
