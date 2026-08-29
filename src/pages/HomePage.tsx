@@ -11,6 +11,7 @@ import WerkwijzeSection from './HomePage/sections/Werkwijze';
 import OverMijSection from './HomePage/sections/OverMij';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
+import TestimonialsSection from './HomePage/sections/Testimonials';
 
 export default function HomePage(): React.JSX.Element {
   return (
@@ -22,6 +23,7 @@ export default function HomePage(): React.JSX.Element {
       <WerkwijzeSection />
 
       <OverMijSection />
+      <TestimonialsSection />
 
       <FaqSection />
 
