@@ -15,7 +15,7 @@ interface ReviewItem {
 const initialReviews: ReviewItem[] = [];
 
 export default function TestimonialsSection() {
-  const [reviews, setReviews] = useState<ReviewItem[]>(initialReviews);
+  const [reviews, setReviews] = useState<ReviewItem[]>([]);
   const [name, setName] = useState("");
   const [role, setRole] = useState("");
   const [rating, setRating] = useState(5);
@@ -26,11 +26,13 @@ export default function TestimonialsSection() {
 
   useEffect(() => {
     if (typeof window !== "undefined") {
-      const saved = localStorage.getItem("visser_reviews");
+      // Clear legacy/cached reviews key so sample reviews never persist or show up
+      localStorage.removeItem("visser_reviews");
+      const saved = localStorage.getItem("visser_user_reviews");
       if (saved) {
         try {
           const parsed = JSON.parse(saved);
-          if (Array.isArray(parsed) && parsed.length > 0) {
+          if (Array.isArray(parsed)) {
             setReviews(parsed);
           }
         } catch {
@@ -42,7 +44,7 @@ export default function TestimonialsSection() {
 
   useEffect(() => {
     if (typeof window !== "undefined") {
-      localStorage.setItem("visser_reviews", JSON.stringify(reviews));
+      localStorage.setItem("visser_user_reviews", JSON.stringify(reviews));
     }
   }, [reviews]);
 
