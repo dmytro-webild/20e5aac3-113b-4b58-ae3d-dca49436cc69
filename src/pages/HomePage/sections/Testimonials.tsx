@@ -12,32 +12,7 @@ interface ReviewItem {
   date: string;
 }
 
-const initialReviews: ReviewItem[] = [
-  {
-    id: "1",
-    name: "Mark van Dijk",
-    role: "Ondernemer Eelde",
-    rating: 5,
-    text: "Fijne samenwerking gehad met Jetsse. Een hele strakke, snelle website opgeleverd die perfect aansluit bij mijn wensen. Duidelijke communicatie en eerlijke prijzen!",
-    date: "12 mei 2024"
-  },
-  {
-    id: "2",
-    name: "Sanne Mulder",
-    role: "Eigenaar Boetiek",
-    rating: 5,
-    text: "Super tevreden over het resultaat! Jetsse denkt echt met je mee en reageert ontzettend snel als je vragen hebt. Mijn klanten vinden de nieuwe site prachtig.",
-    date: "3 april 2024"
-  },
-  {
-    id: "3",
-    name: "Peter de Vries",
-    role: "Lokaal Bedrijf",
-    rating: 5,
-    text: "Eindelijk een webdesigner die duidelijke taal spreekt en afspraken nakomt. Geen onverwachte kosten achteraf en de site werkt uitstekend op mobiel.",
-    date: "18 februari 2024"
-  }
-];
+const initialReviews: ReviewItem[] = [];
 
 export default function TestimonialsSection() {
   const [reviews, setReviews] = useState<ReviewItem[]>(initialReviews);
