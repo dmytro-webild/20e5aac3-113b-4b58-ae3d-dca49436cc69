@@ -1,4 +1,4 @@
-import { useState, useEffect, FormEvent } from "react";
+import { useState, useEffect, type FormEvent } from "react";
 import { Star, Send, CheckCircle } from "lucide-react";
 import TextAnimation from "@/components/ui/TextAnimation";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -110,8 +110,8 @@ export default function TestimonialsSection() {
 
   return (
     <div data-webild-section="testimonials" id="testimonials">
-      <section aria-label="Beoordelingen en reviews" className="py-20">
-        <div className="flex flex-col gap-12 w-content-width mx-auto">
+      <section aria-label="Beoordelingen en reviews" className="">
+        <div className="flex flex-col w-content-width mx-auto">
           <div className="flex flex-col items-center gap-3 text-center">
             <div className="px-3 py-1 text-sm card rounded w-fit">
               <p>Klantbeoordelingen</p>
@@ -157,9 +157,7 @@ export default function TestimonialsSection() {
                         {[1, 2, 3, 4, 5].map((i) => (
                           <Star
                             key={i}
-                            className={`size-4 ${
-                              i <= rev.rating
-                                ? "fill-amber-400 text-amber-400"
+                            className={`size-4 ${ i <= rev.rating ?"fill-amber-400 text-amber-400"
                                 : "fill-transparent text-neutral-600"
                             }`}
                           />
@@ -237,8 +235,7 @@ export default function TestimonialsSection() {
                         className="p-1 focus:outline-none transition-transform hover:scale-110"
                       >
                         <Star
-                          className={`size-6 ${
-                            star <= (hoverRating || rating)
+                          className={`size-6 ${ star <= (hoverRating || rating)
                               ? "fill-amber-400 text-amber-400"
                               : "fill-transparent text-neutral-600"
                           }`}
