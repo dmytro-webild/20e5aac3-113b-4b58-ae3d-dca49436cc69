@@ -12,8 +12,6 @@ interface ReviewItem {
   date: string;
 }
 
-const initialReviews: ReviewItem[] = [];
-
 export default function TestimonialsSection() {
   const [reviews, setReviews] = useState<ReviewItem[]>([]);
   const [name, setName] = useState("");
