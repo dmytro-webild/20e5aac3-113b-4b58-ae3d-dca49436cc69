@@ -58,7 +58,7 @@ export default function TestimonialsSection() {
           if (Array.isArray(parsed) && parsed.length > 0) {
             setReviews(parsed);
           }
-        } catch (e) {
+        } catch {
           // ignore
         }
       }
@@ -157,7 +157,7 @@ export default function TestimonialsSection() {
                         {[1, 2, 3, 4, 5].map((i) => (
                           <Star
                             key={i}
-                            className={`size-4 ${ i <= rev.rating ?"fill-amber-400 text-amber-400"
+                            className={`size-4 ${ i <= rev.rating ? "fill-amber-400 text-amber-400"
                                 : "fill-transparent text-neutral-600"
                             }`}
                           />
