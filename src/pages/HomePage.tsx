@@ -9,26 +9,23 @@ import HeroSection from './HomePage/sections/Hero';
 import DienstenSection from './HomePage/sections/Diensten';
 import WerkwijzeSection from './HomePage/sections/Werkwijze';
 import OverMijSection from './HomePage/sections/OverMij';
-import TestimonialsSection from './HomePage/sections/Testimonials';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
 export default function HomePage(): React.JSX.Element {
   return (
-<>
-  <HeroSection />
+    <>
+      <HeroSection />
 
-  <DienstenSection />
+      <DienstenSection />
 
-  <WerkwijzeSection />
+      <WerkwijzeSection />
 
-  <OverMijSection />
+      <OverMijSection />
 
-  <TestimonialsSection />
+      <FaqSection />
 
-  <FaqSection />
-
-  <ContactSection />
+      <ContactSection />
     </>
   );
 }
